@@ -1,0 +1,40 @@
+name: Data correction
+description: Report a possible data, source, route or interpretation error
+title: "[Data correction] "
+labels:
+  - data-correction
+body:
+  - type: dropdown
+    id: area
+    attributes:
+      label: Affected area
+      options:
+        - Appliance category
+        - Brand profile
+        - State estimate
+        - Common issue or repair range
+        - Source register
+        - Documentation or link
+    validations:
+      required: true
+  - type: input
+    id: record
+    attributes:
+      label: Record or URL
+      description: Name the CSV row, page URL or field that may need correction.
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Evidence
+      description: Explain the issue and link the strongest available source.
+    validations:
+      required: true
+  - type: checkboxes
+    id: privacy
+    attributes:
+      label: Privacy check
+      options:
+        - label: I have not included private account details, credentials or personal documents.
+          required: true

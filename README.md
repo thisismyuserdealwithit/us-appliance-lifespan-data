@@ -1,8 +1,8 @@
 # US Appliance Lifespan by State, Brand and Common Issue
 
-This repository contains the structured research behind [Lifespan Lab](https://appliance-lifespan-guide.masterblaster1.chatgpt.site), an interactive guide to appliance working life, common faults, brand fit and broad state conditions across the United States.
+This repository contains the structured research behind [Appliances Insurance](https://appliancesinsurance.com/), a Finofin LTD publication covering appliance working life, common faults, brand fit and broad state conditions across the United States.
 
-The release contains 300 state-and-appliance estimates covering six appliance categories and all 50 states. It also includes 11 brand profiles, 18 common-issue records, 25 detailed brand-and-appliance research records and a source register. The longer research fields are included intact so journalists, analysts and homeowners can understand the reasoning behind a score instead of seeing a number without context.
+The release contains 300 state-and-appliance estimates covering six appliance categories and all 50 states. It also includes 11 brand profiles, 18 common-issue records, 25 detailed brand-and-appliance research records and a source register. Longer research fields remain intact so journalists, analysts and homeowners can inspect the reasoning behind a score.
 
 ## What is included
 
@@ -22,20 +22,23 @@ The release contains 300 state-and-appliance estimates covering six appliance ca
 
 These are editorial planning estimates, not observed warranty claims or measured failure probabilities. The national category range is multiplied by a restrained state factor and rounded to one decimal place. A state border cannot predict the life of an individual machine. Installation, room temperature, water chemistry, household use, maintenance, parts availability and local service can matter more.
 
-Brand scores are also editorial. First-year service rates, recent-owner satisfaction and long-term survival are different measurements, so the research never treats one as a substitute for another. Read [METHODOLOGY.md](METHODOLOGY.md) before publishing comparisons or rankings.
+Brand scores are also editorial. First-year service rates, recent-owner satisfaction and long-term survival are different measurements, so the research does not treat one as a substitute for another. Read [METHODOLOGY.md](METHODOLOGY.md) before publishing comparisons or rankings.
 
-## Explore and contribute
+## Explore, verify and correct
 
-Use the [interactive research site](https://appliance-lifespan-guide.masterblaster1.chatgpt.site) to compare products and open the longer brand-type pages. If you find an error, have a better primary source or want to share a local service observation, open a GitHub issue. Please include the appliance category, brand, state and source or firsthand context so a proposed change can be evaluated transparently.
+Use the [interactive research site](https://appliancesinsurance.com/) to open the longer category, brand and state pages. If you find an error or have a stronger primary source, open a GitHub issue. Include the appliance category, brand, state and source so the proposed change can be evaluated transparently.
+
+The publisher is [Finofin LTD](https://finofin.com/). This repository is a research release, not a product endorsement or an individual warranty recommendation.
 
 ## Citation
 
 Suggested citation:
 
-> Lifespan Lab. *US Appliance Lifespan by State, Brand and Common Issue*. Version 1.0, July 2026. https://github.com/thisismyuserdealwithit/us-appliance-lifespan-data
+> Lifespan Lab. *US Appliance Lifespan by State, Brand and Common Issue*. Version 1.1, August 2026. https://github.com/thisismyuserdealwithit/us-appliance-lifespan-data
 
 Machine-readable citation metadata is available in [CITATION.cff](CITATION.cff).
 
-## License
+## Licence
 
 The dataset and original documentation are released under [Creative Commons Attribution 4.0 International](LICENSE.md). Please credit Lifespan Lab and link to this repository. Third-party source material remains subject to its original terms.
+
