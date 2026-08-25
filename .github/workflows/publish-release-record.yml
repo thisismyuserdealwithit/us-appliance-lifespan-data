@@ -1,0 +1,31 @@
+name: Publish citable release record
+
+on:
+  push:
+    branches:
+      - main
+    paths:
+      - .github/workflows/publish-release-record.yml
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out the validated dataset
+        uses: actions/checkout@v4
+
+      - name: Create the versioned release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        shell: bash
+        run: |
+          tag="v1.1.0"
+          if gh release view "$tag" >/dev/null 2>&1; then
+            exit 0
+          fi
+          zip -r us-appliance-lifespan-data-v1.1.0.zip             README.md METHODOLOGY.md LICENSE.md CITATION.cff CHANGELOG.md SHA256SUMS data
+          gh release create "$tag"             "us-appliance-lifespan-data-v1.1.0.zip#Versioned research bundle"             --target "22bb1c624eac856de7d30a6e81708421e14b1da5"             --title "US Appliance Lifespan Data v1.1.0"             --notes "A versioned consumer-research bundle with state, appliance, brand and common-issue tables. Canonical research: https://appliancesinsurance.com/. Preserved DOI: https://doi.org/10.5281/zenodo.22080268. Values are editorial planning estimates, not measured failure probabilities or warranty-claim outcomes."
